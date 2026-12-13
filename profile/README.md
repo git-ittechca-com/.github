@@ -45,7 +45,7 @@
 | Project | About |
 | :--- | :--- |
 | [domrep.dev](https://domrep.dev) | Dominican business directory and subdomain platform - a home for small projects, domain and hosting included |
-| **ITtechDEV** | The developer brand of ITtechCA - AI tooling, MCP servers and automation |
+| [ITtechDEV](https://github.com/dev-ittechca-com) | The developer brand of ITtechCA - AI tooling, MCP servers and automation |
 
 ## 📦 Public repositories
 
@@ -55,6 +55,13 @@
 | [stylus](https://github.com/git-ittechca-com/stylus) | Stylus - userstyles manager |
 | [zenfox](https://github.com/git-ittechca-com/zenfox) | zenfox-dev |
 | [nextjs-blog-theme](https://github.com/git-ittechca-com/nextjs-blog-theme) | Customizable Next.js + Tailwind blog starter |
+
+## 📊 GitHub
+
+<p>
+  <a href="https://github.com/git-ittechca-com"><img src="https://img.shields.io/github/followers/git-ittechca-com?style=flat-square&color=2aa198&label=Followers&logo=github&logoColor=white" alt="Followers"></a>
+  <a href="https://github.com/orgs/git-ittechca-com/repositories"><img src="https://img.shields.io/badge/Repositories-See%20all-b58900?style=flat-square&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
 ## 🧰 Stack
 
